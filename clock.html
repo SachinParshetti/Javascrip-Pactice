@@ -1,0 +1,143 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clock</title>
+    <style>
+        .container
+        {
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        .clock
+        {
+            width: 600px;
+            height: 200px;
+            border-radius: 100px;
+            background-image: linear-gradient(rgb(174, 200, 174));
+            color:black;
+            font-weight: bold;
+            font-size: 30px;
+            border:2px solid gray;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .btn{
+            background: #000;
+            border:2px solid white;
+            color:white;
+            border-radius: 10px;
+            padding: 10px
+        }
+
+
+    </style>
+    <script>
+          function Clock()
+          {
+            let date = new Date()
+            document.querySelector(".clock").innerHTML = date.toLocaleTimeString()
+          }
+
+          let id = setInterval(Clock,1000)
+         function stop()
+         {
+            clearInterval(id)
+         }
+
+       function List()
+       {
+         let fruits = ["apple","banana","orange","mango","grapes"]
+         let ol = document.createElement("ol");
+         fruits.map((fruit)=>{
+            let li = document.createElement("li")
+            li.innerHTML = fruit
+
+            ol.appendChild(li)
+
+         })
+
+         document.querySelector(".ol").appendChild(ol)
+       }
+   
+       let array = [1,2,3,4,5,6,7,8,9,10]
+
+       alert("numbers are : "+ array)
+    </script>
+</head>
+
+<body onload="List()">
+     <button class="btn" onclick="stop()">Stop</button>
+       <div class="container">
+              <div class="clock">
+
+              </div>
+
+       </div>
+       <div class="ol">
+
+       </div>
+
+       <label for="disk">Disk usage:</label>
+<meter id="disk" value="6" min="0" max="10">6 out of 10</meter>
+<label for="file">File upload:</label>
+<progress id="file" value="30" max="100">30%</progress>
+
+      
+
+
+<table border="0">
+  <thead>
+    <tr>
+      <th>First Name</th>
+      <th>Last Name</th>
+      <th>Designation</th>
+      <th>Empoyee Id</th>
+    </tr>
+
+  </thead>
+
+  <tbody>
+   <tr>
+    <td>Sham</td><td>Parshetti</td><td>Developer</td><td>101</td>
+   </tr>
+  </tbody>
+</table>
+
+
+
+
+<div id="parent">
+  <button id="child">Click Me</button>
+</div>
+<ul  type="square">
+  <li>item1</li>
+  <li>item2</li>
+  <li>item3</li>
+  <li>item4</li>
+  <li>item5</li>
+</ul>
+
+<span style="height: 100vh; width: 100%; padding: 20px; background-color:red; text-align:center;">im inline element</span>
+<script>
+document.getElementById("parent").addEventListener("click", () => {
+  console.log("Parent (capturing)");
+},true); // <-- "true" enables capturing
+
+document.getElementById("child").addEventListener("click", () => {
+  console.log("Child");
+});
+</script>
+
+
+ <span style="background-color: red; width: 100vw;">adsfasdfasdfasdfasdfasdfasdfasdfasfasdfasdfsadfaasdfkja;sldkfewljkrhpwqerjkahflajkflkjasdhflkjhaldfksjnlaskjdfhalkdsjflaksjdflakjsdfhlkjasfkjasdfhlkjashdfkjhasdlkfjhaslkdjfcbnlkacjaksldjfhliajdcbadc;allajskdfhkjafbcaclkjasdfjkahbdskjbnckqjehfasjkdbclajsbdflbdcasfj;alsfd;kasfdjas;dfadkfj;alksdfj;asldkjfaslkdfj;alfj;lfj;lsdkjf;laskfj;laskdfjasd;lkfj;sdalkjf;afkdj;asdlkjfalskjdfal;skdfjl</span>
+</body>
+</html> 
+
+ 
